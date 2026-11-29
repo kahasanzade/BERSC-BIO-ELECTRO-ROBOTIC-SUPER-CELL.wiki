@@ -1,0 +1,20 @@
+BERSC NAVIGATION
+
+- "[Home](https://github.com/kahasanzade/BERSC-BIO-ELECTRO-ROBOTIC-SUPER-CELL/wiki/Home)" (Home)
+- "[Main Repository](https://github.com/kahasanzade/BERSC-BIO-ELECTRO-ROBOTIC-SUPER-CELL)" (https://github.com/kahasanzade/BERSC-BIO-ELECTRO-ROBOTIC-SUPER-CELL)
+- "[Zenodo DOI](https://doi.org/10.5281/zenodo.24598034)" (https://doi.org/10.5281/zenodo.24598034)
+
+RESEARCH BRANCHES
+
+- BERSC Foundation
+- LIFECORE
+- WEARCORE
+- MUSCLECORE
+- AFFECTIVE CORE
+- G1 / G2 Propulsion
+
+PUBLICATIONS
+
+- Scientific Papers
+- Technical Documentation
+- Research Roadmap
