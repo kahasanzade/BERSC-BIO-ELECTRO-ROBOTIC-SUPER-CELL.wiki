@@ -18,3 +18,4 @@ PUBLICATIONS
 - Scientific Papers
 - Technical Documentation
 - Research Roadmap
+- [BERSC Foundation & Architecture](BERSC-Foundation-&-Architecture)
