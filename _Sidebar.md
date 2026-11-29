@@ -20,3 +20,4 @@ PUBLICATIONS
 - Research Roadmap
 - [BERSC Foundation & Architecture](BERSC-Foundation-&-Architecture)
 - [WEARCORE & MUSCLECORE](BERSC-WEARCORE-&-MUSCLECORE)
+- [BERSC LIFECORE](BERSC-LIFECORE)
